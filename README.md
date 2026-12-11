@@ -42,9 +42,5 @@ print('Predicted CO2 for the corresponding weight and volume:', predictedCO2)
 ## Output:
 <img width="492" height="45" alt="image" src="https://github.com/user-attachments/assets/848d23df-23bd-45da-8f22-5ab5eed181ac" />
 
-### Insert your output
-
-<br>
-
 ## Result
 Thus the multivariate linear regression is implemented and predicted the output using python program.
